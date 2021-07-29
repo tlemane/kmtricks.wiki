@@ -13,22 +13,22 @@ DESCRIPTION
 USAGE
   kmtricks aggregate --run-dir <DIR> [--count <ID:TYPE>] [--matrix <TYPE>] [--pa-matrix <TYPE:P>] [--format <STR>] 
                      [--output <FILE>] [-t/--threads <INT>] [-v/--verbose <STR>] [--sorted] 
-                     [--lz4-in] [--lz4-out] [-h/--help] [--version] 
+                     [--cpr-in] [--cpr-out] [-h/--help] [--version] 
 
 OPTIONS
   [global]
      --run-dir - kmtricks runtime directory. 
 
   [file type]
-     --count     - Aggregate counted k-mers/hashes. [id:kmer|hash] 
-     --matrix    - Aggregate count matrices. [kmer|hash] 
-     --pa-matrix - Aggregate presence/absence matrices. [kmer|hash] 
+     --count     - aggregate counted k-mers/hashes. [id:kmer|hash] 
+     --matrix    - aggregate count matrices. [kmer|hash] 
+     --pa-matrix - aggregate presence/absence matrices. [kmer|hash] 
 
   [I/O options]
-     --format  - output format. [text|bin] {text}
+     --format  - dump in human readable format. [text|bin] {text}
      --sorted  - sorted output (A < C < T < G). [⚑]
-     --lz4-in  - compressed inputs. [⚑]
-     --lz4-out - lz4 compression (ignored with --format text). [⚑]
+     --cpr-in  - compressed inputs. [⚑]
+     --cpr-out - compressed output (ignored with --format text). [⚑]
      --output  - output path. {stdout}
 
   [common]
