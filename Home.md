@@ -1,7 +1,6 @@
 [![License](http://img.shields.io/:license-affero-blue.svg)](http://www.gnu.org/licenses/agpl-3.0.en.html)
 
-![linux](https://github.com/tlemane/kmtricks/workflows/linux/badge.svg)
-![macOS](https://github.com/tlemane/kmtricks/workflows/osx/badge.svg)
+![linux](https://github.com/tlemane/kmtricks/workflows/kmtricks/badge.svg)
 
 kmtricks is a modular tool suite for counting kmers, and constructing Bloom filters or kmer matrices, for large collections of sequencing data. 
 
