@@ -17,19 +17,19 @@ DESCRIPTION
 
 USAGE
   kmtricks count --id <STR> --run-dir <DIR> --mode <STR> [--abundance-min <INT>] [--partition-id <INT>] 
-                 [-t/--threads <INT>] [-v/--verbose <STR>] [--hist] [--clear] [--lz4] 
+                 [-t/--threads <INT>] [-v/--verbose <STR>] [--hist] [--clear] [--cpr] 
                  [-h/--help] [--version] 
 
 OPTIONS
   [global]
-     --id            - sample ID. 
+     --id            - sample ID, as define in kmtricks fof. 
      --run-dir       - kmtricks runtime directory. 
      --abundance-min - min abundance to keep a k-mer/hash. {2}
      --partition-id  - partition id (default: all partitions are processed. {-1}
-     --mode          - count k-mers or hashes. [kmer|kff|hash|vector] 
-     --hist          - Compute k-mer histograms. [⚑]
+     --mode          - count k-mers or hashes. [kmer|hash|vector|kff] 
+     --hist          - compute k-mer histograms. [⚑]
      --clear         - clear super-k-mer files. [⚑]
-     --lz4           - compress output. [⚑]
+     --cpr           - output compressed partitions. [⚑]
 
   [common]
     -t --threads - number of threads. {8}
