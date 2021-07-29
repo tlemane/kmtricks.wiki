@@ -1,6 +1,6 @@
 ## kmtricks API
 
-With a few exceptions, kmtricks API is not meant to do any processing like computing super-k-mers or counting partitions but rather than to be used in conjunction with `kmtricks` tool. It exposes the necessary objects to work with kmtricks outputs and make some computations with them. A real life example is available [here](https://github.com/tlemane/kmtricks/wiki/Real-life-example).
+With a few exceptions, kmtricks API is not meant to do any processing like computing super-k-mers or counting partitions but rather than to be used in conjunction with `kmtricks` tool. It exposes the necessary objects to work with kmtricks outputs and make some computations with them.
 
 ```cpp
 #define WITH_XXHASH
