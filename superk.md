@@ -11,14 +11,14 @@ DESCRIPTION
 
 USAGE
   kmtricks superk --run-dir <DIR> --id <STR> [--restrict-to-list <STR>] [-t/--threads <INT>] 
-                  [-v/--verbose <STR>] [--lz4] [-h/--help] [--version] 
+                  [-v/--verbose <STR>] [--cpr] [-h/--help] [--version] 
 
 OPTIONS
   [global]
      --run-dir          - kmtricks runtime directory. 
-     --id               - sample ID. 
-     --restrict-to-list - Partitions to process, comma separated 
-     --lz4              - lz4 compression. [⚑]
+     --id               - sample ID, as define in the input fof. 
+     --restrict-to-list - process only some partitions, comma separated. 
+     --cpr              - output compressed super-k-mers. [⚑]
 
   [common]
     -t --threads - number of threads. {8}
