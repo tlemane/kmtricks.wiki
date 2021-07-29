@@ -1,3 +1,3 @@
 * [Count matrix](https://github.com/tlemane/kmtricks/wiki/Count-matrix-example)
-* [Membership matrix]()
+* [Membership matrix](https://github.com/tlemane/kmtricks/wiki/Membership-matrix-example)
 * [Index]()
