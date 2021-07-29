@@ -21,23 +21,21 @@ DESCRIPTION
   Merge partitions.
 
 USAGE
-  kmtricks merge --run-dir <DIR> [--partition-id <INT>] [--abundance-min <INT>] [--recurrence-min <INT>] 
-                 [--save-if <INT>] [--from <STR>] [--mode <STR>] [--out-format <STR>] 
-                 [-t/--threads <INT>] [-v/--verbose <STR>] [--clear] [--lz4] [-h/--help] 
+  kmtricks merge --run-dir <DIR> [--partition-id <INT>] [--abundance-min <INT/STR/FLOAT>] 
+                 [--recurrence-min <INT>] [--save-if <INT>] [--mode <MODE:FORMAT:OUT>] 
+                 [-t/--threads <INT>] [-v/--verbose <STR>] [--clear] [--cpr] [-h/--help] 
                  [--version] 
 
 OPTIONS
   [global]
      --run-dir        - kmtricks runtime directory. 
      --partition-id   - partition id (-1 = all partitions are processed). {-1}
-     --abundance-min  - min abundance to keep a k-mer/hash. {2}
-     --recurrence-min - min abundance to keep a k-mer/hash. {1}
+     --abundance-min  - min abundance to keep a k-mer/hash, see README. {1}
+     --recurrence-min - min recurrence to keep a k-mer/hash. {1}
      --save-if        - save a non-solid k-mer if it occurs in N other samples. {0}
-     --from           - from k-mers or hashes. [kmer|hash] {kmer}
-     --mode           - matrix type. [count|pa|bf|bft] {count}
-     --out-format     - output format. [text|bin] {bin}
-     --clear          - clear k-mer/hash files. [⚑]
-     --lz4            - lz4 compression. [⚑]
+     --mode           - matrix mode <mode:format:out>, see README {kmer:count:bin}
+     --clear          - clear partition files. [⚑]
+     --cpr            - output compressed matrices. [⚑]
 
   [common]
     -t --threads - number of threads. {8}
