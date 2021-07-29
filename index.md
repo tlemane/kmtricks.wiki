@@ -1,4 +1,5 @@
-`kmtricks index` is basically a wrapper around HowDeSBT. It allows to compute an HowDeSBT's index from kmtricks's Bloom filters.
+`kmtricks index` is basically a wrapper around HowDeSBT. It allows to compute an HowDeSBT's index from kmtricks's Bloom filters. It can be run only after a complete run of kmtricks in hash mode. See [examples](https://github.com/tlemane/kmtricks/wiki/Index-example).
+
 ## Usage
 
 ```
