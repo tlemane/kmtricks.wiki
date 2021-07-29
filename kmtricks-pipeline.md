@@ -84,7 +84,7 @@ OPTIONS
 * `--save-if <INT>`: If a k-mer/hash is rescue-able, it is keep if it is solid (with an abundance greater than merge-abundance-min) in at least save-if other sample(s).
 
 * `--kff-output`: Supported only with `--until count` in k-mer mode.
-* `--skip-merge`: Skip merge step when using `--mode hash:bft:bin` and that the [rescue]() is not needed.
+* `--skip-merge`: Skip merge step when using `--mode hash:bft:bin` and that the rescue is not needed.
 
 ### Outputs
 
