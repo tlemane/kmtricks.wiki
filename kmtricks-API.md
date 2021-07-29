@@ -23,7 +23,7 @@ With a few exceptions, kmtricks API is not meant to do any processing like compu
 * `km::KmerHashers<1>::Hasher<MAX_K>` (see [Kmer](https://github.com/tlemane/kmtricks/wiki/k-mer-api))
 * `km::KmerHashers<1>::WinHasher<MAX_K>` (see [Repartition](https://github.com/tlemane/kmtricks/wiki/repartition-api))
 
-### With -> #define WITH_KM_IO, requires link with lz4 (see [IOs](https://github.com/tlemane/kmtricks/wiki/io-api))
+### With -> #define WITH_KM_IO, requires link with lz4 and TurboPFor (see [IOs](https://github.com/tlemane/kmtricks/wiki/io-api))
 * `km::KmerMerger<MAX_K, MAX_C>`, `km::HashMerger<MAX_C>` (see [Merge](https://github.com/tlemane/kmtricks/wiki/merge))
 * `km::KmerReader<BUF_SIZE>`, `km::KmerWriter<BUF_SIZE>`
 * `km::HashReader<BUF_SIZE>`, `km::HashWriter<BUF_SIZE>`
