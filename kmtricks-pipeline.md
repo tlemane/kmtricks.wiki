@@ -80,49 +80,48 @@ Depending on parameters, kmtricks can output a lot of different files, a complet
 kmtricks pipeline v1.0.0
 
 DESCRIPTION
-  kmtricks pipeline
+  kmtricks pipeline (run all the steps, repart -> superk -> count -> merge -> format)
 
 USAGE
-  kmtricks pipeline --file <FILE> [--run-dir <DIR>] [--kmer-size <INT>] [--count-abundance-min <INT>] 
-                    [--mode <MODE:FORMAT:OUT>] [--max-memory <INT>] 
-                    [--merge-abundance-min <INT>] [--recurrence-min <INT>] 
-                    [--save-if <INT>] [--until <STR>] [--minimizer-size <INT>] 
-                    [--minimizer-type <INT>] [--repartition-type <INT>] 
-                    [--nb-partitions <INT>] [--restrict-to <FLOAT>] 
-                    [--restrict-to-list <STR>] [--focus <FLOAT>] [--bloom-size <INT>] 
-                    [--bf-format <STR>] [-t/--threads <INT>] [-v/--verbose <STR>] [--hist] 
-                    [--kff-output] [--keep-tmp] [--skip-merge] [--lz4] [-h/--help] [--version] 
+  kmtricks pipeline --file <FILE> --run-dir <DIR> [--kmer-size <INT>] [--count-abundance-min <INT>] 
+                    [--mode <MODE:FORMAT:OUT>] [--merge-abundance-min <INT>] 
+                    [--recurrence-min <INT>] [--save-if <INT>] [--until <STR>] 
+                    [--minimizer-size <INT>] [--minimizer-type <INT>] 
+                    [--repartition-type <INT>] [--nb-partitions <INT>] 
+                    [--restrict-to <FLOAT>] [--restrict-to-list <STR>] [--focus <FLOAT>] 
+                    [--bloom-size <INT>] [--bf-format <STR>] [-t/--threads <INT>] 
+                    [-v/--verbose <STR>] [--hist] [--kff-output] [--keep-tmp] [--skip-merge] 
+                    [--cpr] [-h/--help] [--version] 
 
 OPTIONS
   [global]
      --file                - kmtricks input file, see README.md. 
-     --run-dir             - kmtricks runtime directory. {km_dir}
+     --run-dir             - kmtricks runtime directory. 
      --kmer-size           - size of a k-mer. [8, 127]. {31}
      --count-abundance-min - min abundance to keep a k-mer. {2}
      --mode                - matrix mode <mode:format:out>, see README {kmer:count:bin}
      --hist                - compute k-mer histograms. [⚑]
-     --kff-output          - output counted k-mers in kff format. [⚑]
+     --kff-output          - output counted k-mers in kff format (only with --until count). [⚑]
      --keep-tmp            - keep tmp files. [⚑]
-     --max-memory          - Max memory in mb. {8000}
 
   [merge options]
      --merge-abundance-min - during merge, min abundance to keep a k-mer. {1}
      --recurrence-min      - min recurrence to keep a k-mer. {1}
-     --save-if             - save a non-solid k-mer if it is solid in N other samples. {1}
+     --save-if             - save a non-solid k-mer if it is solid in N other samples. {0}
 
   [pipeline control]
      --until      - run until [all|repart|superk|count|merge|format] {all}
-     --skip-merge - skip merge step, only with --mode bf. [⚑]
+     --skip-merge - skip merge step, only with --mode hash:bft:bin. [⚑]
 
   [advanced performance tweaks]
-     --minimizer-size   - size of minimizers. [4, 16] {10}
+     --minimizer-size   - size of minimizers. [4, 15] {10}
      --minimizer-type   - minimizer type (0=lexi, 1=freq). {0}
      --repartition-type - minimizer repartition (0=unordered, 1=ordered). {0}
      --nb-partitions    - number of partitions (0=auto). {0}
-     --restrict-to      - fraction of partitions to use. [0.05, 1.0] {1.0}
-     --restrict-to-list - Partitions to process, comma separated 
-     --focus            - 0: focus on disk usage, 1: focus on speed. [0.0, 1.0] {1.0}
-     --lz4              - lz4 compression [⚑]
+     --restrict-to      - Process only a fraction of partitions. [0.05, 1.0] {1.0}
+     --restrict-to-list - Process only some partitions, comma separated. 
+     --focus            - 0: focus on disk usage, 1: focus on speed. [0.0, 1.0] {0.5}
+     --cpr              - compression for kmtricks's tmp files. [⚑]
 
   [hash mode configuration]
      --bloom-size - bloom filter size {10000000}
