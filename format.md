@@ -1,3 +1,5 @@
+kmtricks format allows to split Bloom matrices into sample-specific Bloom filters. It can be run only after run kmtricks pipeline --until merge --mode hash:bft:bin.
+
 ## Usage
 
 ```
