@@ -1,3 +1,4 @@
+`kmtricks index` is basically a wrapper around HowDeSBT. It allows to compute an HowDeSBT's index from kmtricks's Bloom filters.
 ## Usage
 
 ```
