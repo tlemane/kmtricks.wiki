@@ -18,13 +18,14 @@ DESCRIPTION
   Dump kmtricks's files in human readable format.
 
 USAGE
-  kmtricks dump --input <FILE> [-o/--output <FILE>] [-t/--threads <INT>] [-v/--verbose <STR>] [-h/--help] 
-                [--version] 
+  kmtricks dump --run-dir <DIR> --input <FILE> [-o/--output <FILE>] [-t/--threads <INT>] [-v/--verbose <STR>] 
+                [-h/--help] [--version] 
 
 OPTIONS
   [global]
-       --input  - path to file. 
-    -o --output - output file. {stdout}
+       --run-dir - kmtricks runtime directory 
+       --input   - path to file. 
+    -o --output  - output file. {stdout}
 
   [common]
     -t --threads - number of threads. {8}
