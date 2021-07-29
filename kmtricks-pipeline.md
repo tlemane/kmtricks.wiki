@@ -4,7 +4,10 @@ Note that it enables to run modules until a specific step using `--until <step>`
 
 ### Overview
 
+Examples are provided [here](https://github.com/tlemane/kmtricks/wiki/examples).
+
 ### Complete usage
+
 ```
 kmtricks pipeline v1.0.0
 
