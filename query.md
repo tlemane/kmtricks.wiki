@@ -1,3 +1,5 @@
+`kmtricks index` allows to query an HowDeSBT's index built with kmtricks's Bloom filters. See [examples](https://github.com/tlemane/kmtricks/wiki/Index-example).
+
 ## Usage
 
 ```
