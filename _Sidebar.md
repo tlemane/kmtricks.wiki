@@ -21,6 +21,7 @@
   * [Repartition](https://github.com/tlemane/kmtricks/wiki/repartition-api)
   * [Merge](https://github.com/tlemane/kmtricks/wiki/merge-api)
   * [IOs](https://github.com/tlemane/kmtricks/wiki/IOs-api)
+* [kmtricks plugins](https://github.com/tlemane/kmtricks/wiki/plugins)
 * [kmtricks socks](https://github.com/tlemane/kmtricks/wiki/kmtricks-socks-interface)
 * [Examples](https://github.com/tlemane/kmtricks/wiki/examples)
   * [Count matrix](https://github.com/tlemane/kmtricks/wiki/Count-matrix-example)
