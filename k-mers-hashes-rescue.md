@@ -8,7 +8,7 @@ In kmtricks, k-mer filtering is achieved by leverage k-mer abundances across sam
 The figure below shows an example of the rescue procedure using sample-specific `soft-min` and the following parameters: `hard-min 1`, `share-min 3` and `recurrence-min 2`. 
 
 <p align="center">
-  <img src="https://github.com/tlemane/kmtricks/blob/main/doc/rescue.png">
+  <img src="https://github.com/tlemane/kmtricks/blob/master/doc/rescue.png">
 </p>
 
 * **H1** has a abundance lower than 3 in D0 but it is solid in at least `share-min` samples (D2, D3, D4).  It is then conserved in D0 (right part of the figure). 
