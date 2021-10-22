@@ -18,7 +18,7 @@ D2: data/2.fasta
 kmtricks pipeline --file ./data/kmtricks.fof     \
                   --run-dir ./membership_example \
                   --mode kmer:pa:bin             \
-                  --count-abundance-min 2        \
+                  --hard-min 2                   \
                   --lz4
 ```
 
