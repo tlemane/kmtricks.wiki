@@ -18,15 +18,15 @@ D2: data/2.fasta
 kmtricks pipeline --file ./data/kmtricks.fof \
                   --run-dir ./matrix_example \
                   --mode kmer:count:bin      \
-                  --count-abundance-min 1    \
-                  --merge-abundance-min 3    \
-                  --save-if 1                \
+                  --hard-min 1    \
+                  --soft-min 3    \
+                  --share-min 1                \
                   --lz4
 ```
 
-* `--count-abundance-min 1` -> During partition counting, all k-mers are kept.
-* `--merge-abundance-min 3` -> During merging, a k-mer in a sample with an abundance less than 3 will be kept only if it is solid in other sample.
-* `--save-if 1`             -> Keep a non-solid k-mer in a sample if it is solid in one other sample.
+* `--hard-min 1` -> During partition counting, all k-mers are kept.
+* `--soft-min 3` -> During merging, a k-mer in a sample with an abundance less than 3 will be kept only if it is solid in other sample.
+* `--share-min 1`  -> Keep a non-solid k-mer in a sample if it is solid in one other sample.
 
 ### Exploit matrix
 Each sub-matrix can then be processed thanks to [kmtricks API](https://github.com/tlemane/kmtricks/wiki/kmtricks-API) or they can be aggregated using [kmtricks aggregate](https://github.com/tlemane/kmtricks/wiki/aggregate):
