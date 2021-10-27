@@ -23,15 +23,15 @@ kmtricks pipeline --file ./data/kmtricks.fof \
                   --soft-min 3               \
                   --share-min 1              \
                   --bloom-size 100000        \
-                  --bf-format howde          \
-                  --lz4
+                  --bf-format howdesbt       \
+                  --cpr
 ```
 
 * `--hard-min 2` -> All k-mers with an abundance >= 2 are kept.
 * `--soft-min 3` -> During merging, a k-mer in a sample with an abundance less than 3 will be kept only if it is solid in other sample.
 * `--share-min 1`             -> Keep a non-solid k-mer in a sample if it is solid in one other sample.
 * `--bloom-size 100000`     -> Requested Bloom filter size, final size = ROUND_UP(size/nb_parts, 8) * nb_parts
-* `--bf-format howde`       -> Dump Bloom filters in HowDeSBT format.
+* `--bf-format howdesbt`       -> Dump Bloom filters in HowDeSBT format.
 
 If the [rescue](https://github.com/tlemane/kmtricks/wiki/k-mers-hashes-rescue) is not necessary, the parameter `--skip-merge` can used to save space and time. In this case, hashes are represented by bit-vector from the counting stage.
 
