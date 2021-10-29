@@ -15,7 +15,7 @@ DESCRIPTION
   kmtricks pipeline (run all the steps, repart -> superk -> count -> merge -> format)
 
 USAGE
-  kmtricks pipeline --file <FILE> --run-dir <DIR> [--kmer-size <INT>] [--count-abundance-min <INT>] 
+  kmtricks pipeline --file <FILE> --run-dir <DIR> [--kmer-size <INT>] [--hard-min <INT>] 
                     [--mode <MODE:FORMAT:OUT>] [--merge-abundance-min <INT>] 
                     [--recurrence-min <INT>] [--save-if <INT>] [--until <STR>] 
                     [--minimizer-size <INT>] [--minimizer-type <INT>] 
@@ -30,7 +30,7 @@ OPTIONS
      --file                - kmtricks input file, see README.md. 
      --run-dir             - kmtricks runtime directory. 
      --kmer-size           - size of a k-mer. [8, 127]. {31}
-     --count-abundance-min - min abundance to keep a k-mer. {2}
+     --hard-min            - min abundance to keep a k-mer. {2}
      --mode                - matrix mode <mode:format:out>, see README {kmer:count:bin}
      --hist                - compute k-mer histograms. [⚑]
      --kff-output          - output counted k-mers in kff format (only with --until count). [⚑]
