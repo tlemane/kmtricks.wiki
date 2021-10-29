@@ -16,7 +16,7 @@ DESCRIPTION
 
 USAGE
   kmtricks pipeline --file <FILE> --run-dir <DIR> [--kmer-size <INT>] [--hard-min <INT>] 
-                    [--mode <MODE:FORMAT:OUT>] [--merge-abundance-min <INT>] 
+                    [--mode <MODE:FORMAT:OUT>] [--soft-min <INT>] 
                     [--recurrence-min <INT>] [--save-if <INT>] [--until <STR>] 
                     [--minimizer-size <INT>] [--minimizer-type <INT>] 
                     [--repartition-type <INT>] [--nb-partitions <INT>] 
@@ -37,7 +37,7 @@ OPTIONS
      --keep-tmp            - keep tmp files. [⚑]
 
   [merge options]
-     --merge-abundance-min - during merge, min abundance to keep a k-mer. {1}
+     --soft-min            - during merge, min abundance to keep a k-mer. {1}
      --recurrence-min      - min recurrence to keep a k-mer. {1}
      --save-if             - save a non-solid k-mer if it is solid in N other samples. {0}
 
@@ -78,13 +78,13 @@ OPTIONS
   * `hash:bf:bin` -> Bloom filter matrix (column-major)
   * `hash:bft:bin` -> Bloom filter matrix (row-major)
 
-* `--merge-abundance-min <INT/STR/FLOAT>`:
-  * All k-mers with an abundance between `count-abundance-min` and `merge-abundance-min` are considering rescue-able. See [kmtricks rescue](https://github.com/tlemane/kmtricks/wiki/k-mers-hashes-rescue).
+* `--soft-min <INT/STR/FLOAT>`:
+  * All k-mers with an abundance between `hard-min` and `soft-min` are considering rescue-able. See [kmtricks rescue](https://github.com/tlemane/kmtricks/wiki/k-mers-hashes-rescue).
   * `<STR>`: a path of a file containing one threshold per line, with the same order as in the input fof
   * `<FLOAT>`: one specific threshold T per sample is computed such that the number of k-mers occurring T times is smaller than VALUE x nb_kmers.
   * `<INT>`: same threshold for all samples.
 * `--recurrence-min <INT>`: All k-mers/hashes that do not occur in at least recurrence-min sample(s) are discarded.
-* `--save-if <INT>`: If a k-mer/hash is rescue-able, it is keep if it is solid (with an abundance greater than merge-abundance-min) in at least save-if other sample(s).
+* `--save-if <INT>`: If a k-mer/hash is rescue-able, it is kept if it is solid (with an abundance greater than soft-min) in at least save-if other sample(s).
 
 * `--kff-output`: Supported only with `--until count` in k-mer mode.
 * `--skip-merge`: Skip merge step when using `--mode hash:bft:bin` and that the rescue is not needed.
