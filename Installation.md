@@ -8,6 +8,7 @@ conda install -c conda-forge -c tlemane kmtricks
 
 Conda package provides the following binaries:
 * `kmtricks`: kmtricks main program
+* `kmtricksp`: kmtricks main program with plugin support
 * `kmtricks-debug`: kmtricks main program for debugging purposes (see [reporting an issue](https://github.com/tlemane/kmtricks/wiki#reporting-an-issue))
 * `kmtricks-socks`: [kmtricks socks interface](https://github.com/tlemane/kmtricks/wiki/kmtricks-socks-interface)
 
