@@ -9,4 +9,4 @@ A1 : /path/to/fastq_A1_1 ! 4
 B1 : /path/to/fastq_B1_1 ; /with/mutiple/fasta_B1_2 ! 2
 ```
 
-If the min abundance threshold is not specified, `--count-abundance-min` is used (see [kmtricks pipeline](https://github.com/tlemane/kmtricks/wiki/kmtricks-pipeline) or [kmtricks count](https://github.com/tlemane/kmtricks/wiki/count)).
+If the min abundance threshold is not specified, `--hard-min` is used (see [kmtricks pipeline](https://github.com/tlemane/kmtricks/wiki/kmtricks-pipeline) or [kmtricks count](https://github.com/tlemane/kmtricks/wiki/count)).
