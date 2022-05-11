@@ -21,7 +21,7 @@ kmtricks pipeline --file ./data/kmtricks.fof \
                   --hard-min 1    \
                   --soft-min 3    \
                   --share-min 1                \
-                  --lz4
+                  --cpr
 ```
 
 * `--hard-min 1` -> During partition counting, all k-mers are kept.
