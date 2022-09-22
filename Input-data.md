@@ -10,3 +10,10 @@ B1 : /path/to/fastq_B1_1 ; /with/mutiple/fasta_B1_2 ! 2
 ```
 
 If the min abundance threshold is not specified, `--hard-min` is used (see [kmtricks pipeline](https://github.com/tlemane/kmtricks/wiki/kmtricks-pipeline) or [kmtricks count](https://github.com/tlemane/kmtricks/wiki/count)).
+
+
+An example on how to get such a file from a folder is:
+
+```
+ls -1 folder/*  | sort -n -t/ -k 2 |awk '{print ++count" : "$1}' > list_files.txt
+```
