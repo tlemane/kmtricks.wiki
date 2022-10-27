@@ -39,7 +39,7 @@ OPTIONS
   [merge options]
      --soft-min            - during merge, min abundance to keep a k-mer. {1}
      --recurrence-min      - min recurrence to keep a k-mer. {1}
-     --save-if             - save a non-solid k-mer if it is solid in N other samples. {0}
+     --share-min           - save a non-solid k-mer if it is solid in N other samples. {0}
 
   [pipeline control]
      --until      - run until [all|repart|superk|count|merge|format] {all}
