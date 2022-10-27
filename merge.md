@@ -32,7 +32,7 @@ OPTIONS
      --partition-id   - partition id (-1 = all partitions are processed). {-1}
      --abundance-min  - min abundance to keep a k-mer/hash, see README. {1}
      --recurrence-min - min recurrence to keep a k-mer/hash. {1}
-     --save-if        - save a non-solid k-mer if it occurs in N other samples. {0}
+     --share-min      - save a non-solid k-mer if it occurs in N other samples. {0}
      --mode           - matrix mode <mode:format:out>, see README {kmer:count:bin}
      --clear          - clear partition files. [⚑]
      --cpr            - output compressed matrices. [⚑]
