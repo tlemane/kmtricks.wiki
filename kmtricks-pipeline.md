@@ -9,37 +9,39 @@ Examples are provided [here](https://github.com/tlemane/kmtricks/wiki/examples).
 ### Complete usage
 
 ```
-kmtricks pipeline v1.0.0
+kmtricks pipeline v1.4.0
 
 DESCRIPTION
   kmtricks pipeline (run all the steps, repart -> superk -> count -> merge -> format)
 
 USAGE
   kmtricks pipeline --file <FILE> --run-dir <DIR> [--kmer-size <INT>] [--hard-min <INT>] 
-                    [--mode <MODE:FORMAT:OUT>] [--soft-min <INT>] 
-                    [--recurrence-min <INT>] [--save-if <INT>] [--until <STR>] 
-                    [--minimizer-size <INT>] [--minimizer-type <INT>] 
-                    [--repartition-type <INT>] [--nb-partitions <INT>] 
-                    [--restrict-to <FLOAT>] [--restrict-to-list <STR>] [--focus <FLOAT>] 
-                    [--bloom-size <INT>] [--bf-format <STR>] [-t/--threads <INT>] 
+                    [--mode <MODE:FORMAT:OUT>] [--repart-from <STR>] 
+                    [--soft-min <INT/STR/FLOAT>] [--recurrence-min <INT>] 
+                    [--share-min <INT>] [--until <STR>] [--minimizer-size <INT>] 
+                    [--minimizer-type <INT>] [--repartition-type <INT>] 
+                    [--nb-partitions <INT>] [--restrict-to <FLOAT>] 
+                    [--restrict-to-list <STR>] [--focus <FLOAT>] [--bloom-size <INT>] 
+                    [--bf-format <STR>] [--bitw <INT>] [-t/--threads <INT>] 
                     [-v/--verbose <STR>] [--hist] [--kff-output] [--keep-tmp] [--skip-merge] 
                     [--cpr] [-h/--help] [--version] 
 
 OPTIONS
   [global]
-     --file                - kmtricks input file, see README.md. 
-     --run-dir             - kmtricks runtime directory. 
-     --kmer-size           - size of a k-mer. [8, 127]. {31}
-     --hard-min            - min abundance to keep a k-mer. {2}
-     --mode                - matrix mode <mode:format:out>, see README {kmer:count:bin}
-     --hist                - compute k-mer histograms. [⚑]
-     --kff-output          - output counted k-mers in kff format (only with --until count). [⚑]
-     --keep-tmp            - keep tmp files. [⚑]
+     --file        - kmtricks input file, see README.md. 
+     --run-dir     - kmtricks runtime directory. 
+     --kmer-size   - size of a k-mer. [8, 127]. {31}
+     --hard-min    - min abundance to keep a k-mer. {2}
+     --mode        - matrix mode <mode:format:out>, see README {kmer:count:bin}
+     --hist        - compute k-mer histograms. [⚑]
+     --kff-output  - output counted k-mers in kff format (only with --until count). [⚑]
+     --keep-tmp    - keep tmp files. [⚑]
+     --repart-from - use repartition from another kmtricks run. 
 
   [merge options]
-     --soft-min            - during merge, min abundance to keep a k-mer. {1}
-     --recurrence-min      - min recurrence to keep a k-mer. {1}
-     --share-min           - save a non-solid k-mer if it is solid in N other samples. {0}
+     --soft-min       - during merge, min abundance to keep a k-mer, see README. {1}
+     --recurrence-min - min recurrence to keep a k-mer. {1}
+     --share-min      - save a non-solid k-mer if it is solid in N other samples. {0}
 
   [pipeline control]
      --until      - run until [all|repart|superk|count|merge|format] {all}
@@ -58,9 +60,10 @@ OPTIONS
   [hash mode configuration]
      --bloom-size - bloom filter size {10000000}
      --bf-format  - bloom filter format. [howdesbt|sdsl] {howdesbt}
+     --bitw       - entry width of cbf, with --mode hash:bfc:bin {2}
 
   [common]
-    -t --threads - number of threads. {8}
+    -t --threads - number of threads. {12}
     -h --help    - show this message and exit. [⚑]
        --version - show version and exit. [⚑]
     -v --verbose - verbosity level [debug|info|warning|error]. {info}
