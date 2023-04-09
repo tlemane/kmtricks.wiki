@@ -14,6 +14,7 @@
   * [kmtricks query](https://github.com/tlemane/kmtricks/wiki/query)
   * [kmtricks dump](https://github.com/tlemane/kmtricks/wiki/dump)
   * [kmtricks aggregate](https://github.com/tlemane/kmtricks/wiki/aggregate)
+  * [kmtricks combine](https://github.com/tlemane/kmtricks/wiki/combine)
   * [kmtricks infos](https://github.com/tlemane/kmtricks/wiki/infos)
 * [kmtricks API](https://github.com/tlemane/kmtricks/wiki/kmtricks-API)
   * [Kmer](https://github.com/tlemane/kmtricks/wiki/k-mer-api)
